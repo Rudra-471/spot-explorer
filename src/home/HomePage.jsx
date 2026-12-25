@@ -4,6 +4,8 @@ import RoadScene from './RoadScene.jsx'
 import SceneBoundary from '../components/SceneBoundary.jsx'
 import Stone from '../components/Stone.jsx'
 
+const Arrow = () => <svg className="arrow" viewBox="0 0 24 14" aria-hidden="true"><path d="M1 7h21M16 1l6 6-6 6" /></svg>
+
 const trips = [
   { range: 5, name: 'An evening out' },
   { range: 15, name: 'Half a day' },
@@ -89,11 +91,10 @@ export default function HomePage() {
         </div>
 
         <section className="hero">
-          <h1>Where to this Sunday?</h1>
-          <p>Meel finds picnic spots near you. Tell it your area and how far you’ll travel, and see the parks, dams, temples and riversides you can reach.</p>
+          <h1>Pack a picnic. Bring home <em>stories.</em></h1>
+          <p>Explore Odisha’s hills and forests, share a meal and laugh together under the trees.</p>
           <div className="hero-actions">
-            <Link to="/explorer" className="btn btn-main">Find a spot</Link>
-            <button type="button" className="btn btn-line" onClick={() => scrollTo({ top: innerHeight * 2, behavior: 'smooth' })}>See how it works</button>
+            <Link to="/explorer" className="btn btn-main">Explore picnic spots <Arrow /></Link>
           </div>
         </section>
 
@@ -113,11 +114,7 @@ export default function HomePage() {
           <h2>Good places are nearer than the search results say</h2>
           <p>
             Search for a day out and you get famous places five hours away. The lake twenty minutes down the road never
-            comes up. Meel starts from your street and works outwards.
-          </p>
-          <p>
-            The name is Hindi for mile. It comes from <span lang="hi">मील का पत्थर</span>, the painted stones on our
-            highways that tell you how far you have left to go.
+            comes up. Picnora starts from your street and works outwards.
           </p>
         </div>
         <div className="pick">
